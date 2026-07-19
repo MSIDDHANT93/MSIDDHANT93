@@ -1,16 +1,45 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Siddhant Medpalliwar 👋</h1>
+<p align="center">
+  <b>AI Product Builder • Backend Engineer • Python • FastAPI • Product Strategy</b>
+</p>
 
-<!--
-**MSIDDHANT93/MSIDDHANT93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Building intelligent software products for smarter cities and better decision support.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- I build AI-powered products with an API-first, modular engineering approach.
+- I work across backend development, product strategy, systems design, and AI-assisted software development.
+- Currently focused on **VayuGati Flow**, an AI-powered traffic intelligence platform.
+- I enjoy turning complex problems into scalable software systems.
+
+### Current Focus
+
+**Founder @ Civion**  
+Building **VayuGati Flow** — an AI-powered traffic intelligence platform for congestion analysis and smarter mobility decisions.
+
+### Tech Stack
+
+`Python` `FastAPI` `Pydantic` `REST APIs` `Git` `GitHub` `Systems Design` `Product Strategy` `Generative AI`
+
+### Featured Projects
+
+- **VayuGati Flow** — AI-powered traffic intelligence platform
+- **Traffic Digital Twin Simulator** — 3D traffic simulation for analysis and decision support
+
+### Certifications
+
+- IIT Guwahati — Advanced Certification Program in Product Management with Generative AI
+- DeepLearning.AI — Generative AI for Software Development
+- DeepLearning.AI — Team Software Engineering with AI
+- DeepLearning.AI — Introduction to Generative AI for Software Development
+- DeepLearning.AI — Build Apps with Windsurf’s AI Coding Agents
+- DeepLearning.AI — Claude Code: A Highly Agentic Coding Assistant
+- DeepLearning.AI — Pydantic for LLM Workflows
+
+### Connect
+
+- GitHub: [MSIDDHANT93](https://github.com/MSIDDHANT93)
